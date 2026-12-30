@@ -1,0 +1,7 @@
+=== Executed on Python 3.14.0 (subnet_check.py) ===
+192.168.10.25/24 and 192.168.10.50/24 -> True
+192.168.10.25/24 and 192.168.20.50/24 -> False
+10.1.4.8/16 and 10.1.9.2/16 -> True
+
+=== Required Modified Test (second address -> 192.168.11.50) ===
+192.168.10.25/24 and 192.168.11.50/24 -> False
